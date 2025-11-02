@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Website Redesign",
+    "client": "TechCorp Inc.",
+    "status": "In Progress",
+    "startDate": "2024-01-01",
+    "endDate": "2024-03-31",
+    "team": ["John Doe", "Jane Smith", "Mike Johnson"],
+    "progress": 65,
+    "budget": 50000
+  },
+  {
+    "id": 2,
+    "name": "Mobile App Development",
+    "client": "StartupXYZ",
+    "status": "Planning",
+    "startDate": "2024-02-15",
+    "endDate": "2024-06-15",
+    "team": ["Sarah Wilson", "David Brown"],
+    "progress": 20,
+    "budget": 75000
+  },
+  {
+    "id": 3,
+    "name": "E-commerce Platform",
+    "client": "RetailPlus",
+    "status": "Completed",
+    "startDate": "2023-10-01",
+    "endDate": "2024-01-15",
+    "team": ["John Doe", "Mike Johnson"],
+    "progress": 100,
+    "budget": 100000
+  }
+]

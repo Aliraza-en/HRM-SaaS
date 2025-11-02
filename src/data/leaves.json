@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "employee": "John Doe",
+    "type": "Annual Leave",
+    "startDate": "2024-02-01",
+    "endDate": "2024-02-05",
+    "days": 5,
+    "status": "Approved",
+    "reason": "Family vacation"
+  },
+  {
+    "id": 2,
+    "employee": "Jane Smith",
+    "type": "Sick Leave",
+    "startDate": "2024-01-25",
+    "endDate": "2024-01-26",
+    "days": 2,
+    "status": "Pending",
+    "reason": "Medical appointment"
+  },
+  {
+    "id": 3,
+    "employee": "Mike Johnson",
+    "type": "Casual Leave",
+    "startDate": "2024-01-30",
+    "endDate": "2024-01-30",
+    "days": 1,
+    "status": "Approved",
+    "reason": "Personal work"
+  }
+]

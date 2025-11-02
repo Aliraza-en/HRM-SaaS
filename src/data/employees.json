@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@company.com",
+    "department": "IT",
+    "position": "Software Engineer",
+    "status": "Active",
+    "joinDate": "2023-01-15",
+    "salary": 75000
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@company.com",
+    "department": "HR",
+    "position": "HR Manager",
+    "status": "Active",
+    "joinDate": "2022-03-20",
+    "salary": 85000
+  },
+  {
+    "id": 3,
+    "name": "Mike Johnson",
+    "email": "mike.johnson@company.com",
+    "department": "Finance",
+    "position": "Accountant",
+    "status": "Active",
+    "joinDate": "2023-06-10",
+    "salary": 65000
+  },
+  {
+    "id": 4,
+    "name": "Sarah Wilson",
+    "email": "sarah.wilson@company.com",
+    "department": "Marketing",
+    "position": "Marketing Specialist",
+    "status": "Active",
+    "joinDate": "2023-08-05",
+    "salary": 60000
+  },
+  {
+    "id": 5,
+    "name": "David Brown",
+    "email": "david.brown@company.com",
+    "department": "Operations",
+    "position": "Operations Manager",
+    "status": "Active",
+    "joinDate": "2021-11-12",
+    "salary": 90000
+  }
+]

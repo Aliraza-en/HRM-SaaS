@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "employee": "John Doe",
+    "points": 150,
+    "category": "Performance",
+    "description": "Completed project ahead of schedule",
+    "date": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "employee": "Jane Smith",
+    "points": 200,
+    "category": "Attendance",
+    "description": "Perfect attendance for the month",
+    "date": "2024-01-20"
+  },
+  {
+    "id": 3,
+    "employee": "Mike Johnson",
+    "points": 100,
+    "category": "Collaboration",
+    "description": "Helped team member with critical task",
+    "date": "2024-01-10"
+  }
+]
